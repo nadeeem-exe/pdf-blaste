@@ -1,0 +1,29 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      ".firebaserc",
+      ".env.example",
+      "README.md",
+      "package*.json",
+      "server.js",
+      "src/**",
+      "db/**",
+      "scripts/**",
+      "test/**",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "cleanUrls": true,
+    "rewrites": [
+      {
+        "source": "/api/**",
+        "run": {
+          "serviceId": "pdf-blaste-api",
+          "region": "us-central1"
+        }
+      }
+    ]
+  }
+}
