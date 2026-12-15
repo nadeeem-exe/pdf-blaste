@@ -1,5 +1,7 @@
 # PDF BLASTE
 
+[🔴 Live Demo](https://nadeeem-exe.github.io/pdf-blaste/)
+
 PDF BLASTE is a client-side photo-to-PDF scanner. Scanning and PDF creation stay local. Optional cloud saves require sign-in and an explicit save action.
 
 ## Cloud architecture
